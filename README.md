@@ -1,5 +1,6 @@
 # MyDiary-release
 Inspired by [Calvin-Huang/MyDiary](https://github.com/Calvin-Huang/MyDiary). Android implementation.
+[<img src="https://gist.github.com/cxmeel/0dbc95191f239b631c3874f4ccf114e2/raw/github.svg" alt="Download" height="32" />](https://github.com/GAMAOVERR/MyDiary-release/releases)
 ## Tech Stack
 - UI: Jetpack Compose (Material 3)
 - Database: Room (SQLite) 
