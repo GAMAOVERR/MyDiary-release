@@ -9,7 +9,7 @@ Inspired by [Calvin-Huang/MyDiary](https://github.com/Calvin-Huang/MyDiary). And
 
 ## Features to implement:
 - Text editor is super hard to navigate.
-- Password and encryption.
+- ~~Password.~~
 - ~~Attach links.~~
 - ~~Attach audios.~~
 - Quick share contacts.
